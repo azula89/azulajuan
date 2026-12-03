@@ -119,3 +119,12 @@ html[lang="en"] #teaching > h1::after { content: "Courses from the last 2 years"
   position: relative;
   height: 44px;
 }
+/* Rebote más corto para que la flecha no tape la frase */
+@keyframes bounce-corto {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-8px); }
+  60% { transform: translateY(-4px); }
+}
+.home .bounce {
+  animation-name: bounce-corto !important;
+}
