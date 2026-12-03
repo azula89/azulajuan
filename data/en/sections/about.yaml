@@ -1,0 +1,33 @@
+section:
+  name: About
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: Professor, Department of Social Sciences
+company:
+  name: Pontifical Catholic University of Peru (PUCP)
+  url: "https://www.pucp.edu.pe/profesor/juan-azula-pastor"
+
+summary: |-
+  Sociologist (PUCP) with an MSc in Social Science Research Methods from Cardiff University (United Kingdom). I work on **quantitative methods**, **applied statistics**, **survey design**, **demography** and **data science for the social sciences**.
+
+socialLinks:
+- name: Email
+  icon: "fas fa-envelope"
+  url: "azula.juan@pucp.pe"
+- name: PUCP profile
+  icon: "fas fa-university"
+  url: "https://www.pucp.edu.pe/profesor/juan-azula-pastor"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/juan-a-48117365/"
+- name: GitHub
+  icon: "fab fa-github"
+  url: "https://github.com/azula89"
+
+resourceLinks:
+- title: "Full CV (PDF)"
+  url: "files/cv-juan-azula-pastor.pdf"

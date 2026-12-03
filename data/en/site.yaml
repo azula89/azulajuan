@@ -1,0 +1,20 @@
+copyright: © 2026 Juan Luis Azula Pastor
+
+description: Academic website of Juan Luis Azula Pastor, sociologist and professor at PUCP specialising in quantitative methods, applied statistics, demography and data science for the social sciences.
+
+customMenus:
+- name: CV (PDF)
+  url: /azulajuan/files/cv-juan-azula-pastor.pdf
+  hideFromNavbar: false
+  showOnFooter: true
+- name: PUCP profile
+  url: https://www.pucp.edu.pe/profesor/juan-azula-pastor
+  hideFromNavbar: true
+  showOnFooter: true
+
+openGraph:
+  title: Juan Luis Azula Pastor
+  type: website
+  description: Sociologist | Quantitative Methods and Data Science. Professor at the Pontifical Catholic University of Peru.
+  image: images/author/juan-azula.png
+  url: https://azula89.github.io/azulajuan/en/

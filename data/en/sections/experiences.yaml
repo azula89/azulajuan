@@ -1,0 +1,51 @@
+section:
+  name: Professional Experience
+  id: experiences
+  enable: false
+  weight: 8
+  showOnNavbar: true
+
+experiences:
+- company:
+    name: Pontifical Catholic University of Peru (PUCP)
+    url: "https://vicerrectorado.pucp.edu.pe/investigacion/"
+    location: Lima, Peru
+    overview: Vice-Rectorate for Research (VRI).
+  positions:
+  - designation: Results and Impact Evaluation Area
+    start: "2021"
+    responsibilities:
+    - Information management for PUCP research grant calls.
+
+- company:
+    name: Ministry of Education of Peru (Minedu)
+    url: "https://www.gob.pe/minedu"
+    location: Lima, Peru
+  positions:
+  - designation: Analyst — Directorate of School Management (DIGE)
+    start: "2019"
+    end: "2021"
+    responsibilities:
+    - Implementation of the Digital Enrolment Project.
+  - designation: Analyst — Directorate of Decentralized Management and Directorate of Rural Services
+    start: "2015"
+    end: "2017"
+
+- company:
+    name: Independent Consultant
+    overview: Minedu, CISEPA – PUCP, Learning Communities (CdeA), SASE Consultores and other institutions.
+  positions:
+  - designation: Consultant
+    start: "2013"
+    end: "2018"
+
+- company:
+    name: Bartolomé de las Casas Institute (IBC)
+    url: "https://www.bcasas.org.pe"
+    location: Peru
+  positions:
+  - designation: Volunteer
+    start: "2012"
+    end: "2012"
+    responsibilities:
+    - Worked with children living in poverty to strengthen their verbal and mathematical reasoning skills.

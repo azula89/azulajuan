@@ -1,0 +1,49 @@
+section:
+  name: Publicaciones
+  id: publications
+  enable: true
+  weight: 5
+  showOnNavbar: true
+
+publications:
+- title: Grado de inserción del aprendizaje dialógico en escuelas peruanas durante los años 2017 y 2018
+  publishedIn:
+    name: Revista Educación y Sociedad, 1, 71–82
+    date: "2020"
+  authors:
+  - name: Barrientos, R.
+  - name: Azula, J. L.
+  paper:
+    url: https://revistaeduysoc.acees.net/index.php/revistaeduysoc/article/view/52
+    urlText: Ver
+
+- title: Métodos de investigación cuantitativa
+  publishedIn:
+    name: Pontificia Universidad Católica del Perú
+    date: "2019"
+  authors:
+  - name: Lau, M. R. et al. (Eds.)
+  - name: Azula, J. L.
+  paper:
+    url: http://repositorio.pucp.edu.pe/index/handle/123456789/168332
+    urlText: Ver
+
+- title: "Hacia una caracterización territorial de los hogares rurales en el Perú"
+  publishedIn:
+    name: XXXI Congreso ALAS
+    date: "2017"
+  authors:
+  - name: Azula, J. L.
+  paper:
+    url: https://cdsa.aacademica.org/000-018/3423
+    urlText: Ver
+
+- title: "Lo agrario en transformación: cambios y continuidades en el Perú"
+  publishedIn:
+    name: "La Colmena: Revista de Sociología"
+    date: "2015"
+  authors:
+  - name: Azula, J. L.
+  paper:
+    url: https://revistas.pucp.edu.pe/index.php/lacolmena/article/view/19022
+    urlText: Ver

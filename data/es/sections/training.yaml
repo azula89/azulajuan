@@ -1,0 +1,85 @@
+section:
+  name: Formación complementaria
+  id: training
+  template: sections/accomplishments.html
+  enable: false
+  weight: 10
+  showOnNavbar: true
+
+accomplishments:
+- name: Topics in Digital and Computational Demography
+  timeline: "Noviembre 2026"
+  organization:
+    name: Max Planck Institute for Demographic Research (MPIDR)
+    url: https://www.demogr.mpg.de
+  courseOverview: Demografía digital y computacional.
+
+- name: Claude Code para la investigación en ciencias sociales (6 h)
+  timeline: "Agosto 2026"
+  organization:
+    name: QLAB – Ciencias Sociales, PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Uso de asistentes de programación con IA en la investigación social.
+
+- name: Taller de diseño de cursos orientado a competencias (12 h)
+  timeline: "Marzo 2026"
+  organization:
+    name: Instituto de Docencia Universitaria, PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Diseño de cursos universitarios orientado a competencias.
+
+- name: SQL Server – Implementación de bases de datos, primer nivel (24 h)
+  timeline: "Julio 2022"
+  organization:
+    name: INFOPUCP
+    url: https://infopucp.pucp.edu.pe
+  courseOverview: Implementación de bases de datos relacionales.
+
+- name: Python intermedio para las Ciencias Sociales y la Gestión Pública (24 h)
+  timeline: "Diciembre 2021"
+  organization:
+    name: Facultad de Ciencias Sociales – QLAB, PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Programación en Python aplicada a las ciencias sociales.
+
+- name: Inteligencia de Negocios – Power BI Cloud (32 h)
+  timeline: "Septiembre 2020"
+  organization:
+    name: CIBERTEC
+    url: https://www.cibertec.edu.pe
+  courseOverview: Modelado, DAX y publicación de tableros en Power BI.
+
+- name: Monitoreo y Evaluación de Políticas Públicas (62 h)
+  timeline: "Septiembre 2016"
+  organization:
+    name: Ministerio de Educación del Perú
+    url: https://www.gob.pe/minedu
+  courseOverview: Monitoreo y evaluación de políticas públicas.
+
+- name: Sistemas de Información Geográfica con ArcGIS (40 h)
+  timeline: "Marzo 2015"
+  organization:
+    name: INTE – PUCP
+    url: https://inte.pucp.edu.pe
+  courseOverview: Instituto de Ciencias de la Naturaleza, Territorio y Energías Renovables.
+
+- name: Diseño curricular por competencias (65 h)
+  timeline: "Septiembre 2013"
+  organization:
+    name: CISE – PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Centro de Investigaciones y Servicios Educativos.
+
+- name: Introducción a la elaboración de líneas de base socioeconómicas (16 h)
+  timeline: "Marzo 2013"
+  organization:
+    name: CISEPA – PUCP
+    url: https://cisepa.pucp.edu.pe
+  courseOverview: Elaboración de líneas de base socioeconómicas.
+
+- name: SPSS avanzado (30 h)
+  timeline: "Febrero 2013"
+  organization:
+    name: Instituto Nacional de Estadística e Informática (INEI)
+    url: https://www.inei.gob.pe
+  courseOverview: Procesamiento y análisis avanzado con SPSS.

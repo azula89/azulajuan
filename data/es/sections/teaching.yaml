@@ -1,0 +1,71 @@
+section:
+  name: Docencia
+  id: teaching
+  template: sections/accomplishments.html
+  enable: true
+  weight: 3
+  showOnNavbar: true
+
+accomplishments:
+- name: Teorías y Técnicas Demográficas
+  timeline: 2026-2
+  organization:
+    name: PUCP · Posgrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Escuela de Posgrado.
+
+- name: Métodos Cuantitativos
+  timeline: 2026-2
+  organization:
+    name: PUCP · Pregrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Facultad de Ciencias Sociales.
+
+- name: Estudios de Población
+  timeline: 2026-1
+  organization:
+    name: PUCP · Pregrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Facultad de Ciencias Sociales.
+
+- name: Métodos Cuantitativos de Investigación
+  timeline: 2026-1
+  organization:
+    name: PUCP · Pregrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Facultad de Gastronomía, Hotelería y Turismo.
+
+- name: Metodología de la Investigación Sociológica 2
+  timeline: 2025-2 · 2024-2
+  organization:
+    name: PUCP · Pregrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Facultad de Ciencias Sociales.
+
+- name: Sociología Rural
+  timeline: 2025-2
+  organization:
+    name: PUCP · Pregrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Facultad de Ciencias Sociales.
+
+- name: Estadística para el Análisis Sociológico 2
+  timeline: 2025-1 · 2024-1
+  organization:
+    name: PUCP · Pregrado
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Facultad de Ciencias Sociales.
+
+- name: Métodos Estadísticos para la Ciencia Política
+  timeline: "2024"
+  organization:
+    name: Universidad Antonio Ruiz de Montoya
+    url: https://www.uarm.edu.pe
+  courseOverview: Pregrado, Ciencia Política.
+
+- name: Taller de Survey Solutions
+  timeline: "2024"
+  organization:
+    name: CISEPA – PUCP
+    url: https://cisepa.pucp.edu.pe
+  courseOverview: Diseño, implementación y gestión de encuestas.

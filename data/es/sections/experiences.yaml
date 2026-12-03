@@ -1,0 +1,51 @@
+section:
+  name: Experiencia profesional
+  id: experiences
+  enable: false
+  weight: 8
+  showOnNavbar: true
+
+experiences:
+- company:
+    name: Pontificia Universidad Católica del Perú (PUCP)
+    url: "https://vicerrectorado.pucp.edu.pe/investigacion/"
+    location: Lima, Perú
+    overview: Vicerrectorado de Investigación (VRI).
+  positions:
+  - designation: Área de Evaluación de Resultados e Impacto
+    start: "2021"
+    responsibilities:
+    - Gestión de la información de los concursos de financiamiento de la investigación de la PUCP.
+
+- company:
+    name: Ministerio de Educación del Perú (Minedu)
+    url: "https://www.gob.pe/minedu"
+    location: Lima, Perú
+  positions:
+  - designation: Analista — Dirección de Gestión Escolar (DIGE)
+    start: "2019"
+    end: "2021"
+    responsibilities:
+    - Implementación del proyecto de Matrícula Digital.
+  - designation: Analista — Dirección de Gestión Descentralizada y Dirección de Servicios Rurales
+    start: "2015"
+    end: "2017"
+
+- company:
+    name: Consultor independiente
+    overview: Minedu, CISEPA – PUCP, Comunidades de Aprendizaje (CdeA), SASE Consultores, entre otras instituciones.
+  positions:
+  - designation: Consultor
+    start: "2013"
+    end: "2018"
+
+- company:
+    name: Instituto Bartolomé de las Casas (IBC)
+    url: "https://www.bcasas.org.pe"
+    location: Perú
+  positions:
+  - designation: Voluntario
+    start: "2012"
+    end: "2012"
+    responsibilities:
+    - Trabajo con niños y niñas en situación de pobreza para fortalecer su razonamiento verbal y matemático.

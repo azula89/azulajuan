@@ -1,0 +1,24 @@
+section:
+  name: Skills
+  id: skills
+  enable: true
+  weight: 7
+  showOnNavbar: true
+
+skills:
+- name: R / RStudio
+  logo: /images/sections/skills/r-logo.png
+  summary: Proficient
+- name: Python
+  logo: /images/sections/skills/python-logo.png
+  summary: Intermediate (certified)
+- name: Power BI
+  logo: /images/sections/skills/bi-logo.png
+  summary: Certified
+- name: Survey Solutions
+  logo: /images/sections/skills/survey-logo.png
+  summary: Survey design and management
+- name: Claude Code
+  summary: AI coding assistant for research
+- name: Languages
+  summary: "Spanish (native) · English, advanced (TOEFL 91)"

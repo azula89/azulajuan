@@ -1,0 +1,24 @@
+section:
+  name: Habilidades
+  id: skills
+  enable: true
+  weight: 7
+  showOnNavbar: true
+
+skills:
+- name: R / RStudio
+  logo: /images/sections/skills/r-logo.png
+  summary: Avanzado
+- name: Python
+  logo: /images/sections/skills/python-logo.png
+  summary: Intermedio (certificado)
+- name: Power BI
+  logo: /images/sections/skills/bi-logo.png
+  summary: Certificado
+- name: Survey Solutions
+  logo: /images/sections/skills/survey-logo.png
+  summary: Diseño y gestión de encuestas
+- name: Claude Code
+  summary: Asistente de IA para programación e investigación
+- name: Idiomas
+  summary: "Español (nativo) · Inglés avanzado (TOEFL 91)"

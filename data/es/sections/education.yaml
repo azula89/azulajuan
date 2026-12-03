@@ -1,0 +1,29 @@
+section:
+  name: Formación
+  id: education
+  template: sections/education-alt.html
+  enable: true
+  weight: 2
+  showOnNavbar: true
+
+degrees:
+- name: MSc in Social Science Research Methods (Sociology)
+  icon: fa-graduation-cap
+  timeframe: 2018 – 2019
+  institution:
+    name: Universidad de Cardiff, Reino Unido
+    url: "https://www.cardiff.ac.uk"
+
+- name: Licenciatura en Sociología (quinto superior)
+  icon: fa-university
+  timeframe: "2015"
+  institution:
+    name: Pontificia Universidad Católica del Perú
+    url: "https://www.pucp.edu.pe"
+
+- name: Diplomatura de Especialización en Ciencia de Datos para las Ciencias Sociales y la Gestión Pública
+  icon: fa-laptop-code
+  timeframe: 2021 – 2022
+  institution:
+    name: Pontificia Universidad Católica del Perú
+    url: "https://www.pucp.edu.pe"

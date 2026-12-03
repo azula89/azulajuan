@@ -1,0 +1,29 @@
+section:
+  name: Premios
+  id: awards
+  template: sections/accomplishments.html
+  enable: true
+  weight: 6
+  showOnNavbar: true
+
+accomplishments:
+- name: Premio a la Innovación y Buenas Prácticas en la Docencia Universitaria
+  timeline: "2026"
+  organization:
+    name: PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Uso de Survey Solutions en el diseño y gestión de encuestas.
+
+- name: Premio a las Buenas Prácticas Docentes
+  timeline: "2024"
+  organization:
+    name: Universidad Antonio Ruiz de Montoya
+    url: https://www.uarm.edu.pe
+  courseOverview: Uso de software y bases de datos públicas en la investigación.
+
+- name: Premio a las Buenas Prácticas en Gestión Educativa
+  timeline: "2016"
+  organization:
+    name: Ministerio de Educación del Perú
+    url: https://www.gob.pe/minedu
+  courseOverview: Dirección de Apoyo a la Gestión Educativa Descentralizada.

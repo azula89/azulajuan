@@ -1,0 +1,29 @@
+section:
+  name: Awards
+  id: awards
+  template: sections/accomplishments.html
+  enable: true
+  weight: 6
+  showOnNavbar: true
+
+accomplishments:
+- name: Award for Innovation and Good Practices in University Teaching
+  timeline: "2026"
+  organization:
+    name: PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Using Survey Solutions for survey design and management.
+
+- name: Award for Good Teaching Practices
+  timeline: "2024"
+  organization:
+    name: Antonio Ruiz de Montoya University
+    url: https://www.uarm.edu.pe
+  courseOverview: Using software and public databases in research.
+
+- name: Award for Good Practices in Educational Management
+  timeline: "2016"
+  organization:
+    name: Ministry of Education of Peru
+    url: https://www.gob.pe/minedu
+  courseOverview: Directorate for Support to Decentralized Educational Management.

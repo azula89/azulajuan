@@ -1,0 +1,48 @@
+section:
+  name: Talks and Activities
+  id: talks
+  template: sections/accomplishments.html
+  enable: false
+  weight: 7
+  showOnNavbar: true
+
+accomplishments:
+- name: Mentor — PUCP Employability Mentoring Program 2026-1
+  timeline: "August 2026"
+  organization:
+    name: Directorate of Student Affairs, PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Mentoring students on their transition into professional work.
+
+- name: Workshop Facilitator — XIV Educational Research Seminar (SIE)
+  timeline: "September 2025"
+  organization:
+    name: Educational Research Seminar
+  courseOverview: Survey design and validation of measurement instruments for decision-making in education.
+
+- name: Speaker — VI Meeting of Teaching Experiences
+  timeline: "July 2025"
+  organization:
+    name: "Teaching, Innovation and Artificial Intelligence — PUCP"
+    url: https://www.pucp.edu.pe
+  courseOverview: The use of Survey Solutions in survey design, implementation and management.
+
+- name: Presenter — "Henri Fayol" Administrative Systems Research Circle
+  timeline: "April 2025"
+  organization:
+    name: Faculty of Law and Political Science, UNMSM
+    url: https://www.unmsm.edu.pe
+  courseOverview: "\"Using R and Python in Political Science.\""
+
+- name: Presenter — Political Science Week
+  timeline: "February 2025"
+  organization:
+    name: School of Political Science, UNMSM
+    url: https://www.unmsm.edu.pe
+  courseOverview: Introduction to Statistics for Social Sciences.
+
+- name: Webinar Speaker
+  timeline: "December 2023"
+  organization:
+    name: College of Sociologists of Peru — Cajamarca Region
+  courseOverview: "Social science research and its tools: qualitative and quantitative approaches."

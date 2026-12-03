@@ -1,0 +1,71 @@
+section:
+  name: Teaching
+  id: teaching
+  template: sections/accomplishments.html
+  enable: true
+  weight: 3
+  showOnNavbar: true
+
+accomplishments:
+- name: Demographic Theories and Techniques
+  timeline: 2026-2
+  organization:
+    name: PUCP · Graduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Graduate School.
+
+- name: Quantitative Methods
+  timeline: 2026-2
+  organization:
+    name: PUCP · Undergraduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Faculty of Social Sciences.
+
+- name: Population Studies
+  timeline: 2026-1
+  organization:
+    name: PUCP · Undergraduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Faculty of Social Sciences.
+
+- name: Quantitative Research Methods
+  timeline: 2026-1
+  organization:
+    name: PUCP · Undergraduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Faculty of Gastronomy, Hospitality and Tourism.
+
+- name: Sociological Research Methodology II
+  timeline: 2025-2 · 2024-2
+  organization:
+    name: PUCP · Undergraduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Faculty of Social Sciences.
+
+- name: Rural Sociology
+  timeline: 2025-2
+  organization:
+    name: PUCP · Undergraduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Faculty of Social Sciences.
+
+- name: Statistics for Sociological Analysis II
+  timeline: 2025-1 · 2024-1
+  organization:
+    name: PUCP · Undergraduate
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/docencia/
+  courseOverview: Faculty of Social Sciences.
+
+- name: Statistical Methods for Political Science
+  timeline: "2024"
+  organization:
+    name: Antonio Ruiz de Montoya University
+    url: https://www.uarm.edu.pe
+  courseOverview: Undergraduate, Political Science.
+
+- name: Survey Solutions Workshop
+  timeline: "2024"
+  organization:
+    name: CISEPA – PUCP
+    url: https://cisepa.pucp.edu.pe
+  courseOverview: Survey design, implementation and management.

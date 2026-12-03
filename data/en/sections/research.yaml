@@ -1,0 +1,29 @@
+section:
+  name: Research
+  id: research
+  template: sections/accomplishments.html
+  enable: true
+  weight: 4
+  showOnNavbar: true
+
+accomplishments:
+- name: Impact of the health crisis on the Peruvian demographic regime
+  timeline: 2025 – 2027
+  organization:
+    name: Co-Researcher · PUCP / CONCYTEC
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/investigaciones/
+  courseOverview: Fertility, family transformations and subsistence strategies in comparative perspective.
+
+- name: Demographic transition and family dynamics in Peru
+  timeline: 2020 – 2022
+  organization:
+    name: Research Assistant · PUCP
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/investigaciones/
+  courseOverview: Life stages and intergenerational relationships.
+
+- name: "Leave No Child Behind: Boys' Disengagement from Education"
+  timeline: "2019"
+  organization:
+    name: Research Assistant · UNESCO / CISEPA
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/investigaciones/
+  courseOverview: Peru case study on boys' disengagement from school.

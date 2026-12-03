@@ -1,0 +1,13 @@
+name: "Juan Luis Azula Pastor"
+nickname: "Juan Azula"
+greeting: "Hola, soy"
+image: "images/author/juan-azula.png"
+
+contactInfo:
+  email: "azula.juan@pucp.pe"
+  github: azula89
+  linkedin: juan-a-48117365
+
+summary:
+  - Sociólogo | Métodos cuantitativos y ciencia de datos
+  - Profesor en la PUCP

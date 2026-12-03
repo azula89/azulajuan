@@ -1,0 +1,48 @@
+section:
+  name: Ponencias y actividades
+  id: talks
+  template: sections/accomplishments.html
+  enable: false
+  weight: 7
+  showOnNavbar: true
+
+accomplishments:
+- name: Mentor — Programa de Mentoría para la Empleabilidad PUCP 2026-1
+  timeline: "Agosto 2026"
+  organization:
+    name: Dirección de Asuntos Estudiantiles, PUCP
+    url: https://www.pucp.edu.pe
+  courseOverview: Mentoría a estudiantes en su inserción profesional.
+
+- name: Facilitador de taller — XIV Seminario de Investigación Educativa (SIE)
+  timeline: "Septiembre 2025"
+  organization:
+    name: Seminario de Investigación Educativa
+  courseOverview: Diseño de encuestas y validación de instrumentos de medición para la toma de decisiones en educación.
+
+- name: Ponente — VI Encuentro de Experiencias Docentes
+  timeline: "Julio 2025"
+  organization:
+    name: "Docencia, innovación e inteligencia artificial — PUCP"
+    url: https://www.pucp.edu.pe
+  courseOverview: El uso de Survey Solutions en el diseño, implementación y gestión de encuestas.
+
+- name: Expositor — Círculo de Investigación de Sistemas Administrativos «Henri Fayol»
+  timeline: "Abril 2025"
+  organization:
+    name: Facultad de Derecho y Ciencia Política, UNMSM
+    url: https://www.unmsm.edu.pe
+  courseOverview: «Uso de R y Python en la Ciencia Política».
+
+- name: Expositor — Semana de la Ciencia Política
+  timeline: "Febrero 2025"
+  organization:
+    name: Escuela de Ciencia Política, UNMSM
+    url: https://www.unmsm.edu.pe
+  courseOverview: Introducción a la estadística para las ciencias sociales.
+
+- name: Ponente de webinar
+  timeline: "Diciembre 2023"
+  organization:
+    name: Colegio de Sociólogos del Perú — Región Cajamarca
+  courseOverview: "La investigación en ciencias sociales y sus herramientas: enfoques cualitativo y cuantitativo."

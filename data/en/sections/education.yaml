@@ -1,0 +1,29 @@
+section:
+  name: Education
+  id: education
+  template: sections/education-alt.html
+  enable: true
+  weight: 2
+  showOnNavbar: true
+
+degrees:
+- name: MSc in Social Science Research Methods (Sociology)
+  icon: fa-graduation-cap
+  timeframe: 2018 – 2019
+  institution:
+    name: Cardiff University, United Kingdom
+    url: "https://www.cardiff.ac.uk"
+
+- name: Bachelor's Degree in Sociology (top fifth)
+  icon: fa-university
+  timeframe: "2015"
+  institution:
+    name: Pontifical Catholic University of Peru
+    url: "https://www.pucp.edu.pe"
+
+- name: Specialization Diploma in Data Science for Social Sciences and Public Management
+  icon: fa-laptop-code
+  timeframe: 2021 – 2022
+  institution:
+    name: Pontifical Catholic University of Peru
+    url: "https://www.pucp.edu.pe"

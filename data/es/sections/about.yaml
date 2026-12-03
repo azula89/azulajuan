@@ -1,0 +1,33 @@
+section:
+  name: Sobre mí
+  id: about
+  enable: true
+  weight: 1
+  showOnNavbar: true
+  template: sections/about.html
+
+designation: Profesor del Departamento de Ciencias Sociales
+company:
+  name: Pontificia Universidad Católica del Perú (PUCP)
+  url: "https://www.pucp.edu.pe/profesor/juan-azula-pastor"
+
+summary: |-
+  Sociólogo por la PUCP y Máster en Métodos de Investigación en Ciencias Sociales por la Universidad de Cardiff (Reino Unido). Trabajo en **métodos cuantitativos**, **estadística aplicada**, **diseño de encuestas**, **demografía** y **ciencia de datos para las ciencias sociales**.
+
+socialLinks:
+- name: Correo
+  icon: "fas fa-envelope"
+  url: "mailto:azula.juan@pucp.pe"
+- name: CV PUCP
+  icon: "fas fa-university"
+  url: "https://www.pucp.edu.pe/profesor/juan-azula-pastor"
+- name: LinkedIn
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/juan-a-48117365/"
+- name: GitHub
+  icon: "fab fa-github"
+  url: "https://github.com/azula89"
+
+resourceLinks:
+- title: "CV completo (PDF)"
+  url: "files/cv-juan-azula-pastor.pdf"

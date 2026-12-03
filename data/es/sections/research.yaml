@@ -1,0 +1,29 @@
+section:
+  name: Investigación
+  id: research
+  template: sections/accomplishments.html
+  enable: true
+  weight: 4
+  showOnNavbar: true
+
+accomplishments:
+- name: Impacto de la crisis sanitaria en el régimen demográfico peruano
+  timeline: 2025 – 2027
+  organization:
+    name: Coinvestigador · PUCP / CONCYTEC
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/investigaciones/
+  courseOverview: Fecundidad, transformaciones familiares y estrategias de subsistencia en perspectiva comparada.
+
+- name: Transición demográfica y dinámicas familiares en el Perú
+  timeline: 2020 – 2022
+  organization:
+    name: Asistente de investigación · PUCP
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/investigaciones/
+  courseOverview: Edades de la vida y relaciones entre generaciones.
+
+- name: "Leave No Child Behind: Boys' Disengagement from Education"
+  timeline: "2019"
+  organization:
+    name: Asistente de investigación · UNESCO / CISEPA
+    url: https://www.pucp.edu.pe/profesor/juan-azula-pastor/investigaciones/
+  courseOverview: Estudio de caso Perú sobre la desvinculación escolar de los varones.

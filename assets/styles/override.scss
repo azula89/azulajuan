@@ -1,0 +1,112 @@
+/* Ajustes propios del sitio (sobre la plantilla Toha) */
+
+/* Barra superior: una sola línea, sin cortes */
+.top-navbar {
+  .navbar-nav {
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+  .navbar-nav .nav-link {
+    white-space: nowrap;
+    font-size: 0.92rem;
+    padding-left: 0.55rem !important;
+    padding-right: 0.55rem !important;
+  }
+  .navbar-brand {
+    white-space: nowrap;
+  }
+}
+
+/* Sobre mí: bloque más angosto y centrado */
+.about-section {
+  max-width: 860px !important;
+}
+
+/* (Publicaciones: ancho definido más abajo) */
+
+/* Portada (Hola, soy...): más baja para no ocupar toda la pantalla */
+.home {
+  height: 58vh !important;
+  min-height: 400px;
+}
+
+/* Publicaciones: una fila de 4 cajas en pantallas grandes */
+.publications-section .container {
+  max-width: 1140px;
+}
+.publications-section #publication-card-holder {
+  display: flex;
+  flex-wrap: wrap;
+}
+.publications-section .pub-filtr-item {
+  flex: 0 0 25%;
+  max-width: 25%;
+  .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .card-header {
+    flex: 1 1 auto;
+  }
+  .card-title {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 991px) {
+  .publications-section .pub-filtr-item {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+@media (max-width: 575px) {
+  .publications-section .pub-filtr-item {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Docencia: cuadrícula de 3 columnas x 3 filas */
+#teaching #accomplishment-card-holder {
+  display: flex;
+  flex-wrap: wrap;
+}
+#teaching #accomplishment-card-holder > div {
+  flex: 0 0 33.333%;
+  max-width: 33.333%;
+  .card {
+    height: 100%;
+  }
+  .card-title {
+    font-size: 1rem;
+  }
+  .card-body p {
+    margin-bottom: 0;
+  }
+  .card-footer {
+    display: none;
+  }
+}
+@media (max-width: 991px) {
+  #teaching #accomplishment-card-holder > div {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+@media (max-width: 575px) {
+  #teaching #accomplishment-card-holder > div {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Subtítulo del título de Docencia (el menú sigue diciendo solo "Docencia") */
+#teaching > h1::after {
+  display: block;
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.7;
+  margin-top: 0.3rem;
+}
+html[lang="es"] #teaching > h1::after { content: "Cursos de los últimos 2 años"; }
+html[lang="en"] #teaching > h1::after { content: "Courses from the last 2 years"; }
