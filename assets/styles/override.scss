@@ -110,3 +110,12 @@
 }
 html[lang="es"] #teaching > h1::after { content: "Cursos de los últimos 2 años"; }
 html[lang="en"] #teaching > h1::after { content: "Courses from the last 2 years"; }
+
+/* Portada: subir el bloque de foto y texto para que no tape la flecha */
+.home .content {
+  top: -72% !important;
+}
+.home .arrow-center {
+  position: relative;
+  height: 44px;
+}
